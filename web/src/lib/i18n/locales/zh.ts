@@ -285,14 +285,14 @@ export const zh: Record<string, string> = {
   "error.botCheckLoad": "无法加载人机验证",
   "error.customStyle": "自定义风格",
   "error.failed": "失败：{msg}",
-  "stage.script": "剧本",
+  "stage.director": "剧本",
   "stage.character": "角色",
-  // Pipeline stages
+  // Pipeline stages（键名必须与 lib/api.ts 的 STAGES 标识一致）
   "stage.voice": "声音",
   "stage.keyframes": "关键帧",
   "stage.shots": "镜头",
-  "stage.score": "配乐",
-  "stage.edit": "剪辑",
+  "stage.music": "配乐",
+  "stage.assemble": "剪辑",
   "stage.render": "渲染",
   "stage.subtitles": "字幕",
 

@@ -285,14 +285,14 @@ export const en: Record<string, string> = {
   "error.botCheckLoad": "could not load the bot check",
   "error.customStyle": "Custom style",
   "error.failed": "Failed: {msg}",
-  "stage.script": "Script",
+  "stage.director": "Script",
   "stage.character": "Character",
-  // Pipeline stages
+  // Pipeline stages (keys must match the STAGES ids in lib/api.ts)
   "stage.voice": "Voice",
   "stage.keyframes": "Keyframes",
   "stage.shots": "Shots",
-  "stage.score": "Score",
-  "stage.edit": "Edit",
+  "stage.music": "Score",
+  "stage.assemble": "Edit",
   "stage.render": "Render",
   "stage.subtitles": "Subtitles",
 

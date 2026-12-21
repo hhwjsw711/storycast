@@ -285,14 +285,14 @@ export const ja: Record<string, string> = {
   "error.botCheckLoad": "ボットチェックを読み込めませんでした",
   "error.customStyle": "カスタム絵柄",
   "error.failed": "失敗：{msg}",
-  "stage.script": "脚本",
+  "stage.director": "脚本",
   "stage.character": "キャラクター",
-  // Pipeline stages
+  // Pipeline stages（キーは lib/api.ts の STAGES ID と一致させること）
   "stage.voice": "声",
   "stage.keyframes": "キーフレーム",
   "stage.shots": "ショット",
-  "stage.score": "スコア",
-  "stage.edit": "編集",
+  "stage.music": "スコア",
+  "stage.assemble": "編集",
   "stage.render": "レンダリング",
   "stage.subtitles": "字幕",
 

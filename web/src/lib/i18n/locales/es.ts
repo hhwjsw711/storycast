@@ -285,14 +285,14 @@ export const es: Record<string, string> = {
   "error.botCheckLoad": "no se pudo cargar el control antibots",
   "error.customStyle": "Estilo personalizado",
   "error.failed": "Falló: {msg}",
-  "stage.script": "Guion",
+  "stage.director": "Guion",
   "stage.character": "Personaje",
-  // Pipeline stages
+  // Pipeline stages (las claves deben coincidir con los ids de STAGES en lib/api.ts)
   "stage.voice": "Voz",
   "stage.keyframes": "Fotogramas clave",
   "stage.shots": "Tomas",
-  "stage.score": "Música",
-  "stage.edit": "Edición",
+  "stage.music": "Música",
+  "stage.assemble": "Edición",
   "stage.render": "Renderizado",
   "stage.subtitles": "Subtítulos",
 
